@@ -93,7 +93,49 @@ A finance-oriented microservices case study exploring independently deployable s
 ## 📂 All public repositories
 
 <!-- REPOSITORIES:START -->
-_Repository list is populated and refreshed automatically by GitHub Actions. Run the “Update public repositories” workflow once after setup._
+**39 public repositories** · Last refreshed: 30 Dec 2026
+
+| Repository | Description | Language | Stars |
+|---|---|---|---:|
+| [aditya-a24](https://github.com/aditya-a24/aditya-a24) | No description | Python | ⭐ 0 |
+| [springMVC](https://github.com/aditya-a24/springMVC) | No description | Java | ⭐ 0 |
+| [springbootdemo](https://github.com/aditya-a24/springbootdemo) | No description | Java | ⭐ 0 |
+| [eCom-render-ready](https://github.com/aditya-a24/eCom-render-ready) | No description | Java | ⭐ 0 |
+| [eCom](https://github.com/aditya-a24/eCom) | eCommerce application using Java, Hibernate, Servlet, JSP | Java | ⭐ 0 |
+| [TekPyramidClass](https://github.com/aditya-a24/TekPyramidClass) | No description | Java | ⭐ 0 |
+| [Hibernate](https://github.com/aditya-a24/Hibernate) | Implement CRUD, 1st level, 2nd level caching using Pure Hibernate | Java | ⭐ 0 |
+| [Hibernate-JPA](https://github.com/aditya-a24/Hibernate-JPA) | Implementing CRUD operation with Criteria API, 1st Level Caching, 2nd Level Caching, HazelCast 3rd party 2nd level caching and InfiniSpan 3rd party 2nd level caching | Java | ⭐ 0 |
+| [TekPyramidProject](https://github.com/aditya-a24/TekPyramidProject) | No description | Java | ⭐ 0 |
+| [TekPyramidAssignments](https://github.com/aditya-a24/TekPyramidAssignments) | No description | Java | ⭐ 0 |
+| [Java-Collection-Project](https://github.com/aditya-a24/Java-Collection-Project) | No description | Java | ⭐ 0 |
+| [Searching-Algorithms](https://github.com/aditya-a24/Searching-Algorithms) | No description | Java | ⭐ 0 |
+| [Sorting-Algorithm](https://github.com/aditya-a24/Sorting-Algorithm) | No description | Java | ⭐ 0 |
+| [github-final-project](https://github.com/aditya-a24/github-final-project) | No description | Shell | ⭐ 0 |
+| [LogisticsShippingRates-](https://github.com/aditya-a24/LogisticsShippingRates-) | No description | Python | ⭐ 0 |
+| [The-Odin-Projects](https://github.com/aditya-a24/The-Odin-Projects) | No description | HTML | ⭐ 0 |
+| [restaurant](https://github.com/aditya-a24/restaurant) | No description | JavaScript | ⭐ 0 |
+| [JS-Projects](https://github.com/aditya-a24/JS-Projects) | No description | HTML | ⭐ 0 |
+| [HTML-CSS-JS-Projects](https://github.com/aditya-a24/HTML-CSS-JS-Projects) | HTML, CSS & JS Projects | CSS | ⭐ 0 |
+| [EH](https://github.com/aditya-a24/EH) | No description | — | ⭐ 0 |
+| [College-Work](https://github.com/aditya-a24/College-Work) | No description | HTML | ⭐ 1 |
+| [github-actions-continuous-delivery-azure](https://github.com/aditya-a24/github-actions-continuous-delivery-azure) | No description | JavaScript | ⭐ 0 |
+| [github-actions-for-ci](https://github.com/aditya-a24/github-actions-for-ci) | No description | JavaScript | ⭐ 0 |
+| [hello-github-actions](https://github.com/aditya-a24/hello-github-actions) | No description | Dockerfile | ⭐ 0 |
+| [github-pages-with-jekyll](https://github.com/aditya-a24/github-pages-with-jekyll) | No description | — | ⭐ 0 |
+| [markdown-portfolio](https://github.com/aditya-a24/markdown-portfolio) | No description | — | ⭐ 0 |
+| [github-slideshow](https://github.com/aditya-a24/github-slideshow) | A robot powered training repository :robot: | HTML | ⭐ 0 |
+| [THM](https://github.com/aditya-a24/THM) | No description | — | ⭐ 0 |
+| [Java](https://github.com/aditya-a24/Java) | No description | Java | ⭐ 0 |
+| [Python-practice](https://github.com/aditya-a24/Python-practice) | Just to learn Python | Python | ⭐ 0 |
+| [aditya_A-portfolio](https://github.com/aditya-a24/aditya_A-portfolio) | This is my first portfolio. | HTML | ⭐ 0 |
+| [grid](https://github.com/aditya-a24/grid) | social media grid just for practice | HTML | ⭐ 0 |
+| [Technical-Documentation-Page](https://github.com/aditya-a24/Technical-Documentation-Page) | "Technical Documentation Page" Project | HTML | ⭐ 0 |
+| [Product-landing-page](https://github.com/aditya-a24/Product-landing-page) | Product Landing Page. | HTML | ⭐ 0 |
+| [C-practice](https://github.com/aditya-a24/C-practice) | No description | C | ⭐ 0 |
+| [survey-form](https://github.com/aditya-a24/survey-form) | COVID-19 Survey Form | HTML | ⭐ 0 |
+| [Elon-Musk-Tribute-page](https://github.com/aditya-a24/Elon-Musk-Tribute-page) | Tribute to Elon Musk. | HTML | ⭐ 0 |
+| [Tribute-page](https://github.com/aditya-a24/Tribute-page) | Tribute to P.M. Narendra Modi | HTML | ⭐ 0 |
+| [my_first_web_page](https://github.com/aditya-a24/my_first_web_page) | No description | HTML | ⭐ 0 |
 <!-- REPOSITORIES:END -->
 
 ## 📊 GitHub overview
