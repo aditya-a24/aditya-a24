@@ -141,7 +141,7 @@ A finance-oriented microservices case study exploring independently deployable s
 ## 📊 GitHub overview
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aditya-a24&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=aditya-a24&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics"/>
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=aditya-a24&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
 </div>
 
