@@ -1,9 +1,9 @@
 name: Update public repositories
 
-on:
+'on':
   workflow_dispatch:
   schedule:
-    - cron: "0 9 * * 1"
+    - cron: '0 9 * * 1'
 
 permissions:
   contents: write
@@ -19,7 +19,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
+          python-version: '3.x'
 
       - name: Update repository list
         run: python scripts/update_repositories.py
