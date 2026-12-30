@@ -1,5 +1,5 @@
-import os
-import requests
+import json
+import urllib.request
 from datetime import datetime, timezone
 
 USERNAME = "aditya-a24"
@@ -10,13 +10,7 @@ END_MARKER = "<!-- REPOSITORIES:END -->"
 
 
 def fetch_repositories():
-    url = f"https://api.github.com/users/{USERNAME}/repos"
-
-    params = {
-        "per_page": 100,
-        "sort": "updated",
-        "type": "owner"
-    }
+    url = f"https://api.github.com/users/{USERNAME}/repos?per_page=100&sort=updated&type=owner"
 
     headers = {
         "Accept": "application/vnd.github+json"
@@ -27,16 +21,10 @@ def fetch_repositories():
     if token:
         headers["Authorization"] = f"Bearer {token}"
 
-    response = requests.get(
-        url,
-        params=params,
-        headers=headers,
-        timeout=30
-    )
+    request = urllib.request.Request(url, headers=headers)
 
-    response.raise_for_status()
-
-    repositories = response.json()
+    with urllib.request.urlopen(request, timeout=30) as response:
+        repositories = json.loads(response.read().decode("utf-8"))
 
     return [
         repo for repo in repositories
